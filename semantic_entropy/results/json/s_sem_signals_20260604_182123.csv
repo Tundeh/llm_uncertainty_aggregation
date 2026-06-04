@@ -1,0 +1,16 @@
+question_id,s_sem,num_generations,num_clusters,clustering_method,is_correct,benchmark
+b01,0.6616,8,2,embedding,True,json
+b02,0.5623,8,2,embedding,True,json
+b03,0.0,8,1,embedding,True,json
+b04,0.3768,8,2,embedding,True,json
+b05,0.3768,8,2,embedding,True,json
+b06,0.0,8,1,embedding,True,json
+b07,0.0,8,1,embedding,True,json
+b08,0.0,8,1,embedding,True,json
+b09,0.3768,8,2,embedding,False,json
+b10,0.0,8,1,embedding,True,json
+b11,0.3768,8,2,embedding,True,json
+b12,0.0,8,1,embedding,True,json
+b13,0.0,8,1,embedding,True,json
+b14,0.0,8,1,embedding,False,json
+b15,0.0,8,1,embedding,True,json

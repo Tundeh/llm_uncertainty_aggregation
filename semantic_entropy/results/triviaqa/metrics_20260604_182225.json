@@ -1,0 +1,9 @@
+{
+  "n_questions": 10,
+  "prr": 0.0952,
+  "auroc_failure_detection": 0.8889,
+  "spearman_uncertainty_vs_failure": 0.4087,
+  "mean_s_sem": 1.3591,
+  "mean_s_sem_correct": 0.9003,
+  "mean_s_sem_incorrect": 1.4101
+}

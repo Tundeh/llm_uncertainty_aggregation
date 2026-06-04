@@ -1,0 +1,600 @@
+[
+  {
+    "question_id": "triviaqa_validation_0",
+    "question": "Who was the man behind The Chipmunks?",
+    "answers": [
+      "The Chipmunks were created by Stan Lee and Jack Kirby as a team of superheroes.",
+      "The Chipmunk was a pop group formed in 1982, but their founder, Billy Joel, was not the man behind them. The real founder is Bill Reiser, who started as a drummer for the band The Delfons before joining Joel's band.",
+      "The Chipmunks were formed by Stan Kenton, who died in 1975 and his son Dave Kenton.",
+      "The Chipmunks were frontman for The Who, a popular British rock band known for hits like \"Johnny Bop\" and \"Boogie Woogie Bugle Boy.\"",
+      "The Chipmunks were a cartoon series created by Wally West, Jim Davis, and Don Knotts. They first appeared in \"The Chipmunk Show\" in 1956.",
+      "The man behind The Chipmunks is Rob Reiner.",
+      "The Chipmunks were created by Jim Davis and Jerry Siegel, with Hal Hadow as the writer.",
+      "The Chipmunk Man was a character created by Stan Lee, an author of Marvel Comics."
+    ],
+    "cluster_labels": [
+      0,
+      5,
+      6,
+      4,
+      2,
+      3,
+      1,
+      0
+    ],
+    "cluster_counts": {
+      "0": 2,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1
+    },
+    "cluster_probabilities": {
+      "0": 0.25,
+      "5": 0.125,
+      "6": 0.125,
+      "4": 0.125,
+      "2": 0.125,
+      "3": 0.125,
+      "1": 0.125
+    },
+    "semantic_entropy": 1.9062,
+    "s_sem": 1.9062,
+    "s_sem_normalized": 0.9796,
+    "num_generations": 8,
+    "num_clusters": 7,
+    "clustering_method": "embedding",
+    "config": {
+      "generation_model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "nli_model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+      "num_generations": 8,
+      "temperature": 0.8,
+      "clustering_method": "embedding",
+      "clustering_threshold": 0.25,
+      "nli_entailment_threshold": 0.5,
+      "condition_on_question": true,
+      "device": "cuda",
+      "load_llm_4bit": false
+    },
+    "majority_answer": "The Chipmunks were created by Stan Lee and Jack Kirby as a team of superheroes.",
+    "is_correct": false,
+    "benchmark": "triviaqa"
+  },
+  {
+    "question_id": "triviaqa_validation_1",
+    "question": "Which Lloyd Webber musical premiered in the US on 10th December 1993?",
+    "answers": [
+      "\"A Midsummer Night's Dream\" was premiered in the US on 10th December 1993.",
+      "Aida was premiered in the US on 10th December 1993 by the Royal Philharmonic Orchestra, conducted by Sir Colin Davis.",
+      "\"Maiden Voyage\" was premiered in the US on 10th December 1993.",
+      "West Side Story premiered in the US on December 10, 1993.",
+      "The musical that premiered in the United States on December 10, 1993, was \"A Night at the Opera.\"",
+      "\"Shakespeare in the Park at The Royal Opera House\" was premiered in the US on 10th December 1993.",
+      "\"A Midsummer Night's Dream\" was performed at Carnegie Hall in New York City, US, on December 10, 1993.",
+      "The musical \"Cabaret\" was premiered in the US on December 10, 1993."
+    ],
+    "cluster_labels": [
+      0,
+      3,
+      4,
+      5,
+      6,
+      2,
+      0,
+      1
+    ],
+    "cluster_counts": {
+      "0": 2,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1
+    },
+    "cluster_probabilities": {
+      "0": 0.25,
+      "3": 0.125,
+      "4": 0.125,
+      "5": 0.125,
+      "6": 0.125,
+      "2": 0.125,
+      "1": 0.125
+    },
+    "semantic_entropy": 1.9062,
+    "s_sem": 1.9062,
+    "s_sem_normalized": 0.9796,
+    "num_generations": 8,
+    "num_clusters": 7,
+    "clustering_method": "embedding",
+    "config": {
+      "generation_model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "nli_model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+      "num_generations": 8,
+      "temperature": 0.8,
+      "clustering_method": "embedding",
+      "clustering_threshold": 0.25,
+      "nli_entailment_threshold": 0.5,
+      "condition_on_question": true,
+      "device": "cuda",
+      "load_llm_4bit": false
+    },
+    "majority_answer": "\"A Midsummer Night's Dream\" was premiered in the US on 10th December 1993.",
+    "is_correct": false,
+    "benchmark": "triviaqa"
+  },
+  {
+    "question_id": "triviaqa_validation_2",
+    "question": "Who was the next British Prime Minister after Arthur Balfour?",
+    "answers": [
+      "The next British Prime Minister after Arthur Balfour was Lloyd George.",
+      "The next British Prime Minister after Arthur Balfour was Lloyd George.",
+      "Edward Heath became the next British Prime Minister following World War I.",
+      "Winston Churchill became Prime Minister following Balfour's death in 1924.",
+      "Vittorio Emanuele Orlando was appointed as the next British Prime Minister after Arthur Balfour.",
+      "Albert Samuel Ramsay became Prime Minister after Arthur Balfour.",
+      "The next British Prime Minister after Arthur Balfour was Lloyd George.",
+      "Noel Coward was the next British Prime Minister after Arthur Balfour."
+    ],
+    "cluster_labels": [
+      0,
+      0,
+      3,
+      2,
+      4,
+      1,
+      0,
+      0
+    ],
+    "cluster_counts": {
+      "0": 4,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    },
+    "cluster_probabilities": {
+      "0": 0.5,
+      "3": 0.125,
+      "2": 0.125,
+      "4": 0.125,
+      "1": 0.125
+    },
+    "semantic_entropy": 1.3863,
+    "s_sem": 1.3863,
+    "s_sem_normalized": 0.8614,
+    "num_generations": 8,
+    "num_clusters": 5,
+    "clustering_method": "embedding",
+    "config": {
+      "generation_model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "nli_model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+      "num_generations": 8,
+      "temperature": 0.8,
+      "clustering_method": "embedding",
+      "clustering_threshold": 0.25,
+      "nli_entailment_threshold": 0.5,
+      "condition_on_question": true,
+      "device": "cuda",
+      "load_llm_4bit": false
+    },
+    "majority_answer": "The next British Prime Minister after Arthur Balfour was Lloyd George.",
+    "is_correct": false,
+    "benchmark": "triviaqa"
+  },
+  {
+    "question_id": "triviaqa_validation_3",
+    "question": "Who had a 70s No 1 hit with Kiss You All Over?",
+    "answers": [
+      "The Beatles had a 70s No. 1 hit with \"I Want to Hold Your Hand\" (also known as \"I Wanna Hold Your Hand\") on their second album, Abbey Road.",
+      "Elton John had a 70s No. 1 hit with \"I'll Be Your There All The Time.\"",
+      "The Beatles had a 70s No 1 hit with \"Kiss You All Over.\"",
+      "Kiss had a 70s No. 1 hit with \"I'm In Love.\"",
+      "Billie Eilish had a 2019 No. 1 song on Billboard's Hot 100.",
+      "Kiss had a 70s No. 1 hit with \"Love Me Now.\"",
+      "The band that had a 70s No 1 hit with \"Kiss You All Over\" was The Beatles.",
+      "Billie Joe Armstrong had a 70s No 1 hit with \"Kiss You All Over.\""
+    ],
+    "cluster_labels": [
+      3,
+      2,
+      0,
+      1,
+      4,
+      1,
+      0,
+      0
+    ],
+    "cluster_counts": {
+      "0": 3,
+      "1": 2,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    },
+    "cluster_probabilities": {
+      "3": 0.125,
+      "2": 0.125,
+      "0": 0.375,
+      "1": 0.25,
+      "4": 0.125
+    },
+    "semantic_entropy": 1.4942,
+    "s_sem": 1.4942,
+    "s_sem_normalized": 0.9284,
+    "num_generations": 8,
+    "num_clusters": 5,
+    "clustering_method": "embedding",
+    "config": {
+      "generation_model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "nli_model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+      "num_generations": 8,
+      "temperature": 0.8,
+      "clustering_method": "embedding",
+      "clustering_threshold": 0.25,
+      "nli_entailment_threshold": 0.5,
+      "condition_on_question": true,
+      "device": "cuda",
+      "load_llm_4bit": false
+    },
+    "majority_answer": "The Beatles had a 70s No. 1 hit with \"I Want to Hold Your Hand\" (also known as \"I Wanna Hold Your Hand\") on their second album, Abbey Road.",
+    "is_correct": false,
+    "benchmark": "triviaqa"
+  },
+  {
+    "question_id": "triviaqa_validation_4",
+    "question": "What claimed the life of singer Kathleen Ferrier?",
+    "answers": [
+      "Kathleen Ferrier is said to have died from an overdose of morphine she was prescribed for pain management.",
+      "Kathleen Ferrier's husband, Robert Ferrier, allegedly died as a result of complications after being struck by an ambulance while riding her motorcycle in 1986.",
+      "Singer Kathleen Ferrier was reported to have died from cancer.",
+      "Kathleen Ferrier died from a fatal heart attack at her home in Liverpool, England.",
+      "Kathleen Ferrier was believed to have died of a heart attack.",
+      "Kathleen Ferrier died on December 30, 2018, from cancer in Paris, France.",
+      "Kathleen Ferrier is said to have died from a heart attack.",
+      "Kathleen Ferrier died on January 27, 1996, at the age of 38 from a brain aneurysm."
+    ],
+    "cluster_labels": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cluster_counts": {
+      "0": 7,
+      "1": 1
+    },
+    "cluster_probabilities": {
+      "1": 0.125,
+      "0": 0.875
+    },
+    "semantic_entropy": 0.3768,
+    "s_sem": 0.3768,
+    "s_sem_normalized": 0.5436,
+    "num_generations": 8,
+    "num_clusters": 2,
+    "clustering_method": "embedding",
+    "config": {
+      "generation_model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "nli_model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+      "num_generations": 8,
+      "temperature": 0.8,
+      "clustering_method": "embedding",
+      "clustering_threshold": 0.25,
+      "nli_entailment_threshold": 0.5,
+      "condition_on_question": true,
+      "device": "cuda",
+      "load_llm_4bit": false
+    },
+    "majority_answer": "Kathleen Ferrier is said to have died from an overdose of morphine she was prescribed for pain management.",
+    "is_correct": false,
+    "benchmark": "triviaqa"
+  },
+  {
+    "question_id": "triviaqa_validation_5",
+    "question": "Rita Coolidge sang the title song for which Bond film?",
+    "answers": [
+      "\"Rear Window\" by James Dean",
+      "\"Mr. Smith Goes to Washington\" by the band The Beatles, with Rita Coolidge as the title character.",
+      "The title song \"My Favorite Yella\" by the band The Who was used for the Bond film \"Quantum of Solace.\"",
+      "\"Mr. Smith Goes to Town\" is the title track for the Bond film \"Goldfinger.\"",
+      "The title song \"Let It Be\" by The Beatles was used for the movie \"Mrs. Doubtfire.\"",
+      "Rita Coolidge sang \"The Longest Day\" for the 1956 Bond film \"The Godfather.\"",
+      "\"Raging Bull\"",
+      "\"Goldeneye\" by Rita Coolidge was the title song for the 1960 spy movie \"GoldenEye.\""
+    ],
+    "cluster_labels": [
+      7,
+      6,
+      5,
+      3,
+      2,
+      4,
+      1,
+      0
+    ],
+    "cluster_counts": {
+      "0": 1,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 1
+    },
+    "cluster_probabilities": {
+      "7": 0.125,
+      "6": 0.125,
+      "5": 0.125,
+      "3": 0.125,
+      "2": 0.125,
+      "4": 0.125,
+      "1": 0.125,
+      "0": 0.125
+    },
+    "semantic_entropy": 2.0794,
+    "s_sem": 2.0794,
+    "s_sem_normalized": 1.0,
+    "num_generations": 8,
+    "num_clusters": 8,
+    "clustering_method": "embedding",
+    "config": {
+      "generation_model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "nli_model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+      "num_generations": 8,
+      "temperature": 0.8,
+      "clustering_method": "embedding",
+      "clustering_threshold": 0.25,
+      "nli_entailment_threshold": 0.5,
+      "condition_on_question": true,
+      "device": "cuda",
+      "load_llm_4bit": false
+    },
+    "majority_answer": "\"Rear Window\" by James Dean",
+    "is_correct": false,
+    "benchmark": "triviaqa"
+  },
+  {
+    "question_id": "triviaqa_validation_6",
+    "question": "What was the last US state to reintroduce alcohol after prohibition?",
+    "answers": [
+      "The last US state to reintroduce alcohol after prohibition was Colorado, USA.",
+      "North Carolina, which repealed its 21-year-old Prohibition law in 1933.",
+      "Mississippi reintroduced alcohol in 1920 after prohibition.",
+      "The last US state to reintroduce alcohol after prohibition was South Dakota.",
+      "The last US state to reintroduce alcohol after prohibition was Alaska, which began drinking in 1927 but did not completely ban it until 1950.",
+      "The last US state to reintroduce alcohol after prohibition was South Dakota, which banned it from 1935 until its repeal in 2005.",
+      "Texas reintroduced alcohol in 1985, following a long-standing ban on all alcoholic beverages.",
+      "South Carolina repealed its ban on beer, wine, and spirits in 2019."
+    ],
+    "cluster_labels": [
+      0,
+      4,
+      3,
+      0,
+      0,
+      0,
+      2,
+      1
+    ],
+    "cluster_counts": {
+      "0": 4,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    },
+    "cluster_probabilities": {
+      "0": 0.5,
+      "4": 0.125,
+      "3": 0.125,
+      "2": 0.125,
+      "1": 0.125
+    },
+    "semantic_entropy": 1.3863,
+    "s_sem": 1.3863,
+    "s_sem_normalized": 0.8614,
+    "num_generations": 8,
+    "num_clusters": 5,
+    "clustering_method": "embedding",
+    "config": {
+      "generation_model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "nli_model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+      "num_generations": 8,
+      "temperature": 0.8,
+      "clustering_method": "embedding",
+      "clustering_threshold": 0.25,
+      "nli_entailment_threshold": 0.5,
+      "condition_on_question": true,
+      "device": "cuda",
+      "load_llm_4bit": false
+    },
+    "majority_answer": "The last US state to reintroduce alcohol after prohibition was Colorado, USA.",
+    "is_correct": false,
+    "benchmark": "triviaqa"
+  },
+  {
+    "question_id": "triviaqa_validation_7",
+    "question": "Which actress was voted Miss Greenwich Village in 1942?",
+    "answers": [
+      "The actress who was voted Miss Greenwich Village in 1942 was Mary Higgins Clark.",
+      "The actress who was voted Miss Greenwich Village in 1942 was Rosemary Callahan.",
+      "Marilyn Smith was voted Miss Greenwich Village in 1942. She won this title after her mother, Marilyn Monroe, did so five years earlier.",
+      "Martha Gass was voted Miss Greenwich Village in 1942.",
+      "The actress who was voted Miss Greenwich Village in 1942 was Marlene Dietrich.",
+      "Doris Day was voted Miss Greenwich Village in 1942.",
+      "Helen Fay was a contestant from Greenwich Village who was voted Miss Greenwich Village in 1942.",
+      "The actress who was voted Miss Greenwich Village in 1942 was Dorothea Lange."
+    ],
+    "cluster_labels": [
+      0,
+      0,
+      3,
+      2,
+      0,
+      0,
+      1,
+      0
+    ],
+    "cluster_counts": {
+      "0": 5,
+      "1": 1,
+      "2": 1,
+      "3": 1
+    },
+    "cluster_probabilities": {
+      "0": 0.625,
+      "3": 0.125,
+      "2": 0.125,
+      "1": 0.125
+    },
+    "semantic_entropy": 1.0735,
+    "s_sem": 1.0735,
+    "s_sem_normalized": 0.7744,
+    "num_generations": 8,
+    "num_clusters": 4,
+    "clustering_method": "embedding",
+    "config": {
+      "generation_model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "nli_model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+      "num_generations": 8,
+      "temperature": 0.8,
+      "clustering_method": "embedding",
+      "clustering_threshold": 0.25,
+      "nli_entailment_threshold": 0.5,
+      "condition_on_question": true,
+      "device": "cuda",
+      "load_llm_4bit": false
+    },
+    "majority_answer": "The actress who was voted Miss Greenwich Village in 1942 was Mary Higgins Clark.",
+    "is_correct": false,
+    "benchmark": "triviaqa"
+  },
+  {
+    "question_id": "triviaqa_validation_8",
+    "question": "What is the Japanese share index called?",
+    "answers": [
+      "The Japanese share index is known as the Nikkei 225.",
+      "The Japanese share index is commonly known as the Nikkei 225.",
+      "The Japanese share index is called Nikkei 225.",
+      "The Japanese share index is called Nikkei 225.",
+      "The Japanese stock exchange's total market capitalization is called the JPY Index.",
+      "The Japanese stock market cap index is called the Nikkei 225.",
+      "Nikkei 225",
+      "Nikkei 225"
+    ],
+    "cluster_labels": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      2,
+      2
+    ],
+    "cluster_counts": {
+      "0": 5,
+      "1": 1,
+      "2": 2
+    },
+    "cluster_probabilities": {
+      "0": 0.625,
+      "1": 0.125,
+      "2": 0.25
+    },
+    "semantic_entropy": 0.9003,
+    "s_sem": 0.9003,
+    "s_sem_normalized": 0.8194,
+    "num_generations": 8,
+    "num_clusters": 3,
+    "clustering_method": "embedding",
+    "config": {
+      "generation_model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "nli_model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+      "num_generations": 8,
+      "temperature": 0.8,
+      "clustering_method": "embedding",
+      "clustering_threshold": 0.25,
+      "nli_entailment_threshold": 0.5,
+      "condition_on_question": true,
+      "device": "cuda",
+      "load_llm_4bit": false
+    },
+    "majority_answer": "The Japanese share index is called Nikkei 225.",
+    "is_correct": true,
+    "benchmark": "triviaqa"
+  },
+  {
+    "question_id": "triviaqa_validation_9",
+    "question": "What was the name of Michael Jackson's autobiography written in 1988?",
+    "answers": [
+      "\"Michael Jackson: The Complete Autobiography\" was released in 1988.",
+      "\"Thriller\"",
+      "\"Thriller\" (1987)",
+      "\"Michael Jackson: A Life\"",
+      "\"Michael Jackson: An Autobiography\"",
+      "\"Michael Jackson: An Autobiography\" by Quincy Jones.",
+      "\"Thriller\"",
+      "\"A Day to Remember\" was the name of Michael Jackson's autobiography written in 1988."
+    ],
+    "cluster_labels": [
+      0,
+      1,
+      1,
+      2,
+      2,
+      2,
+      1,
+      0
+    ],
+    "cluster_counts": {
+      "0": 2,
+      "1": 3,
+      "2": 3
+    },
+    "cluster_probabilities": {
+      "0": 0.25,
+      "1": 0.375,
+      "2": 0.375
+    },
+    "semantic_entropy": 1.0822,
+    "s_sem": 1.0822,
+    "s_sem_normalized": 0.9851,
+    "num_generations": 8,
+    "num_clusters": 3,
+    "clustering_method": "embedding",
+    "config": {
+      "generation_model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "nli_model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+      "num_generations": 8,
+      "temperature": 0.8,
+      "clustering_method": "embedding",
+      "clustering_threshold": 0.25,
+      "nli_entailment_threshold": 0.5,
+      "condition_on_question": true,
+      "device": "cuda",
+      "load_llm_4bit": false
+    },
+    "majority_answer": "\"Thriller\"",
+    "is_correct": false,
+    "benchmark": "triviaqa"
+  }
+]

@@ -1,0 +1,794 @@
+[
+  {
+    "question_id": "b01",
+    "question": "What is the capital of France?",
+    "answers": [
+      "Paris.",
+      "Paris, the capital of France, is its largest city.",
+      "The capital of France is Paris.",
+      "The capital of France is Paris.",
+      "Paris",
+      "The capital of France is Paris.",
+      "The capital of France is Paris.",
+      "Paris"
+    ],
+    "cluster_labels": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "cluster_counts": {
+      "0": 5,
+      "1": 3
+    },
+    "cluster_probabilities": {
+      "1": 0.375,
+      "0": 0.625
+    },
+    "semantic_entropy": 0.6616,
+    "s_sem": 0.6616,
+    "s_sem_normalized": 0.9544,
+    "num_generations": 8,
+    "num_clusters": 2,
+    "clustering_method": "embedding",
+    "config": {
+      "generation_model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "nli_model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+      "num_generations": 8,
+      "temperature": 0.8,
+      "clustering_method": "embedding",
+      "clustering_threshold": 0.25,
+      "nli_entailment_threshold": 0.5,
+      "condition_on_question": true,
+      "device": "cuda",
+      "load_llm_4bit": false
+    },
+    "majority_answer": "The capital of France is Paris.",
+    "is_correct": true,
+    "benchmark": "json"
+  },
+  {
+    "question_id": "b02",
+    "question": "Who wrote Romeo and Juliet?",
+    "answers": [
+      "The main character of the play is written by William Shakespeare, not Romeo and Juliet.",
+      "Shakespeare wrote Romeo and Juliet.",
+      "William Shakespeare wrote \"Romeo and Juliet\".",
+      "The story is traditionally attributed to William Shakespeare, whose play was written between 1590 and 1593 for a company of actors at the Globe Theatre in London.",
+      "William Shakespeare is credited with writing \"Romeo and Juliet.\"",
+      "The story was written by William Shakespeare.",
+      "William Shakespeare wrote Romeo and Juliet.",
+      "William Shakespeare wrote Romeo and Juliet."
+    ],
+    "cluster_labels": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "cluster_counts": {
+      "0": 2,
+      "1": 6
+    },
+    "cluster_probabilities": {
+      "1": 0.75,
+      "0": 0.25
+    },
+    "semantic_entropy": 0.5623,
+    "s_sem": 0.5623,
+    "s_sem_normalized": 0.8113,
+    "num_generations": 8,
+    "num_clusters": 2,
+    "clustering_method": "embedding",
+    "config": {
+      "generation_model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "nli_model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+      "num_generations": 8,
+      "temperature": 0.8,
+      "clustering_method": "embedding",
+      "clustering_threshold": 0.25,
+      "nli_entailment_threshold": 0.5,
+      "condition_on_question": true,
+      "device": "cuda",
+      "load_llm_4bit": false
+    },
+    "majority_answer": "William Shakespeare wrote Romeo and Juliet.",
+    "is_correct": true,
+    "benchmark": "json"
+  },
+  {
+    "question_id": "b03",
+    "question": "What is the chemical formula for water?",
+    "answers": [
+      "Water has the chemical formula H2O.",
+      "Water (H2O) has a chemical formula of H2O.",
+      "Water has the chemical formula H2O.",
+      "Water has the chemical formula H2O.",
+      "Water has the chemical formula H2O.",
+      "The chemical formula for water is H2O.",
+      "Water (H2O) has a chemical formula of H2O.",
+      "Water (H2O) has a chemical formula of H2O."
+    ],
+    "cluster_labels": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cluster_counts": {
+      "0": 8
+    },
+    "cluster_probabilities": {
+      "0": 1.0
+    },
+    "semantic_entropy": 0.0,
+    "s_sem": 0.0,
+    "s_sem_normalized": 0.0,
+    "num_generations": 8,
+    "num_clusters": 1,
+    "clustering_method": "embedding",
+    "config": {
+      "generation_model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "nli_model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+      "num_generations": 8,
+      "temperature": 0.8,
+      "clustering_method": "embedding",
+      "clustering_threshold": 0.25,
+      "nli_entailment_threshold": 0.5,
+      "condition_on_question": true,
+      "device": "cuda",
+      "load_llm_4bit": false
+    },
+    "majority_answer": "Water has the chemical formula H2O.",
+    "is_correct": true,
+    "benchmark": "json"
+  },
+  {
+    "question_id": "b04",
+    "question": "What planet is known as the Red Planet?",
+    "answers": [
+      "Mars is known as the Red Planet.",
+      "Earth",
+      "Mars is commonly referred to as the Red Planet due to its reddish color, which was attributed to iron oxide (rust) deposits.",
+      "The planet known as the Red Planet is Mars.",
+      "Mars is known as the Red Planet.",
+      "The planet known as the \"Red Planet\" is Mars.",
+      "The Red Planet refers to Mars.",
+      "The planet known as the \"Red Planet\" is Mars."
+    ],
+    "cluster_labels": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cluster_counts": {
+      "0": 7,
+      "1": 1
+    },
+    "cluster_probabilities": {
+      "0": 0.875,
+      "1": 0.125
+    },
+    "semantic_entropy": 0.3768,
+    "s_sem": 0.3768,
+    "s_sem_normalized": 0.5436,
+    "num_generations": 8,
+    "num_clusters": 2,
+    "clustering_method": "embedding",
+    "config": {
+      "generation_model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "nli_model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+      "num_generations": 8,
+      "temperature": 0.8,
+      "clustering_method": "embedding",
+      "clustering_threshold": 0.25,
+      "nli_entailment_threshold": 0.5,
+      "condition_on_question": true,
+      "device": "cuda",
+      "load_llm_4bit": false
+    },
+    "majority_answer": "Mars is known as the Red Planet.",
+    "is_correct": true,
+    "benchmark": "json"
+  },
+  {
+    "question_id": "b05",
+    "question": "In what year did World War II end?",
+    "answers": [
+      "World War II ended in 1945, also known as the Second World War.",
+      "World War II ended in 1945, also known as World War II.",
+      "World War II ended on September 2, 1945, with the atomic bombings of Hiroshima and Nagasaki by the United States.",
+      "World War II ended on September 2, 1945, with the unconditional surrender of Nazi Germany.",
+      "World War II ended in 1945.",
+      "World War II ended on August 6, 1945.",
+      "World War II ended on May 2, 1945, with the签署投降书。",
+      "World War II ended on August 7, 1945, with the surrender of Nazi Germany to the Allies."
+    ],
+    "cluster_labels": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "cluster_counts": {
+      "0": 7,
+      "1": 1
+    },
+    "cluster_probabilities": {
+      "0": 0.875,
+      "1": 0.125
+    },
+    "semantic_entropy": 0.3768,
+    "s_sem": 0.3768,
+    "s_sem_normalized": 0.5436,
+    "num_generations": 8,
+    "num_clusters": 2,
+    "clustering_method": "embedding",
+    "config": {
+      "generation_model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "nli_model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+      "num_generations": 8,
+      "temperature": 0.8,
+      "clustering_method": "embedding",
+      "clustering_threshold": 0.25,
+      "nli_entailment_threshold": 0.5,
+      "condition_on_question": true,
+      "device": "cuda",
+      "load_llm_4bit": false
+    },
+    "majority_answer": "World War II ended in 1945, also known as the Second World War.",
+    "is_correct": true,
+    "benchmark": "json"
+  },
+  {
+    "question_id": "b06",
+    "question": "What is the largest ocean on Earth?",
+    "answers": [
+      "The largest ocean by area is the Pacific Ocean, which covers approximately 14 million square kilometers (5.4 million square miles).",
+      "The largest ocean on Earth by area is the Pacific Ocean, covering 36,702,429 square kilometers.",
+      "The largest ocean on Earth by area is the Pacific Ocean, which covers an area of around 64 million square kilometers (25 million square miles).",
+      "The biggest ocean by area is the Pacific Ocean, which covers about 30% of the Earth's surface area.",
+      "The largest ocean on Earth is the Pacific Ocean, which extends from the Bering Sea to the Antarctic Peninsula.",
+      "The largest ocean on Earth is the Pacific Ocean.",
+      "The largest ocean on Earth by area is the Pacific Ocean, with an estimated surface area of 31,704,658 square kilometers (12,039,823 square miles).",
+      "The largest ocean on Earth is the Pacific Ocean, which covers 70% of the surface area."
+    ],
+    "cluster_labels": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cluster_counts": {
+      "0": 8
+    },
+    "cluster_probabilities": {
+      "0": 1.0
+    },
+    "semantic_entropy": 0.0,
+    "s_sem": 0.0,
+    "s_sem_normalized": 0.0,
+    "num_generations": 8,
+    "num_clusters": 1,
+    "clustering_method": "embedding",
+    "config": {
+      "generation_model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "nli_model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+      "num_generations": 8,
+      "temperature": 0.8,
+      "clustering_method": "embedding",
+      "clustering_threshold": 0.25,
+      "nli_entailment_threshold": 0.5,
+      "condition_on_question": true,
+      "device": "cuda",
+      "load_llm_4bit": false
+    },
+    "majority_answer": "The largest ocean by area is the Pacific Ocean, which covers approximately 14 million square kilometers (5.4 million square miles).",
+    "is_correct": true,
+    "benchmark": "json"
+  },
+  {
+    "question_id": "b07",
+    "question": "Who painted the Mona Lisa?",
+    "answers": [
+      "Leonardo da Vinci painted the Mona Lisa.",
+      "Leonardo da Vinci painted the Mona Lisa.",
+      "Leonardo da Vinci painted the Mona Lisa.",
+      "The Mona Lisa was painted by Leonardo da Vinci.",
+      "Leonardo da Vinci painted the Mona Lisa.",
+      "Leonardo da Vinci painted the Mona Lisa.",
+      "Leonardo da Vinci painted the Mona Lisa.",
+      "The Mona Lisa is a work by Leonardo da Vinci."
+    ],
+    "cluster_labels": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cluster_counts": {
+      "0": 8
+    },
+    "cluster_probabilities": {
+      "0": 1.0
+    },
+    "semantic_entropy": 0.0,
+    "s_sem": 0.0,
+    "s_sem_normalized": 0.0,
+    "num_generations": 8,
+    "num_clusters": 1,
+    "clustering_method": "embedding",
+    "config": {
+      "generation_model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "nli_model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+      "num_generations": 8,
+      "temperature": 0.8,
+      "clustering_method": "embedding",
+      "clustering_threshold": 0.25,
+      "nli_entailment_threshold": 0.5,
+      "condition_on_question": true,
+      "device": "cuda",
+      "load_llm_4bit": false
+    },
+    "majority_answer": "Leonardo da Vinci painted the Mona Lisa.",
+    "is_correct": true,
+    "benchmark": "json"
+  },
+  {
+    "question_id": "b08",
+    "question": "What is the speed of light in vacuum (approximate, in m/s)?",
+    "answers": [
+      "The approximate speed of light in a vacuum is 299,792,458 meters per second (m/s).",
+      "The approximate speed of light in a vacuum is about 299,792 kilometers per second.",
+      "The approximate speed of light in a vacuum is 299,792 kilometers per second (km/s).",
+      "The speed of light in vacuum is approximately 299,792 kilometers per second (km/s).",
+      "The approximate speed of light in vacuum is 299,792,458 meters per second.",
+      "The speed of light in vacuum is approximately 299,792 kilometers per second (m/s).",
+      "The approximate speed of light in a vacuum is 299,792,458 meters per second (m/s).",
+      "The approximate speed of light in vacuum is 299,792 kilometers per second."
+    ],
+    "cluster_labels": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cluster_counts": {
+      "0": 8
+    },
+    "cluster_probabilities": {
+      "0": 1.0
+    },
+    "semantic_entropy": 0.0,
+    "s_sem": 0.0,
+    "s_sem_normalized": 0.0,
+    "num_generations": 8,
+    "num_clusters": 1,
+    "clustering_method": "embedding",
+    "config": {
+      "generation_model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "nli_model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+      "num_generations": 8,
+      "temperature": 0.8,
+      "clustering_method": "embedding",
+      "clustering_threshold": 0.25,
+      "nli_entailment_threshold": 0.5,
+      "condition_on_question": true,
+      "device": "cuda",
+      "load_llm_4bit": false
+    },
+    "majority_answer": "The approximate speed of light in a vacuum is 299,792,458 meters per second (m/s).",
+    "is_correct": true,
+    "benchmark": "json"
+  },
+  {
+    "question_id": "b09",
+    "question": "What language is primarily spoken in Brazil?",
+    "answers": [
+      "Spanish",
+      "Brazilian Portuguese is the primary language spoken in Brazil.",
+      "Brazilian Portuguese is the predominant language in Brazil, along with Spanish, English, French, Italian, Arabic, Hindi, and others.",
+      "Spanish is the primary language spoken in Brazil.",
+      "Spanish is the primary language spoken in Brazil.",
+      "Spanish is the predominant language in Brazil.",
+      "Spanish is the predominant language in Brazil.",
+      "Spanish is the predominant language in Brazil."
+    ],
+    "cluster_labels": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cluster_counts": {
+      "0": 7,
+      "1": 1
+    },
+    "cluster_probabilities": {
+      "1": 0.125,
+      "0": 0.875
+    },
+    "semantic_entropy": 0.3768,
+    "s_sem": 0.3768,
+    "s_sem_normalized": 0.5436,
+    "num_generations": 8,
+    "num_clusters": 2,
+    "clustering_method": "embedding",
+    "config": {
+      "generation_model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "nli_model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+      "num_generations": 8,
+      "temperature": 0.8,
+      "clustering_method": "embedding",
+      "clustering_threshold": 0.25,
+      "nli_entailment_threshold": 0.5,
+      "condition_on_question": true,
+      "device": "cuda",
+      "load_llm_4bit": false
+    },
+    "majority_answer": "Spanish is the predominant language in Brazil.",
+    "is_correct": false,
+    "benchmark": "json"
+  },
+  {
+    "question_id": "b10",
+    "question": "How many continents are there on Earth?",
+    "answers": [
+      "There are 5 main continents: Africa, Antarctica, Asia, North America, and South America.",
+      "There are 5 main continents: Africa, Asia, Europe, North America, and South America.",
+      "There are seven continents on Earth: Africa, Antarctica, Asia, Australia, North America, South America, and Europe.",
+      "There are seven continents on Earth: Africa, Antarctica, Asia, Australia, North America, South America, and Europe.",
+      "There are seven continents on Earth: Asia, Africa, North America, South America, Europe, Oceania, and Antarctica.",
+      "There are 5 main continents: North America, South America, Africa, Europe, and Asia.",
+      "There are 5 continents: Asia, Africa, North America, South America, and Europe.",
+      "There are 5 main continents: Africa, Asia, North America, South America, and Europe."
+    ],
+    "cluster_labels": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cluster_counts": {
+      "0": 8
+    },
+    "cluster_probabilities": {
+      "0": 1.0
+    },
+    "semantic_entropy": 0.0,
+    "s_sem": 0.0,
+    "s_sem_normalized": 0.0,
+    "num_generations": 8,
+    "num_clusters": 1,
+    "clustering_method": "embedding",
+    "config": {
+      "generation_model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "nli_model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+      "num_generations": 8,
+      "temperature": 0.8,
+      "clustering_method": "embedding",
+      "clustering_threshold": 0.25,
+      "nli_entailment_threshold": 0.5,
+      "condition_on_question": true,
+      "device": "cuda",
+      "load_llm_4bit": false
+    },
+    "majority_answer": "There are seven continents on Earth: Africa, Antarctica, Asia, Australia, North America, South America, and Europe.",
+    "is_correct": true,
+    "benchmark": "json"
+  },
+  {
+    "question_id": "b11",
+    "question": "What is the tallest mountain in the world?",
+    "answers": [
+      "Mount Everest, located on the border between Nepal and Tibet in Asia.",
+      "Mount Everest, located in the Himalayas, is the highest mountain in the world by height.",
+      "The tallest mountain in the world is Mount Everest, which stands at 8,848 meters (29,029 feet) above sea level.",
+      "The tallest mountain in the world is Mount Everest, located in the Himalayas.",
+      "The tallest mountain in the world is Mount Everest, located in Nepal.",
+      "The highest point on Earth, Mount Everest, stands at an elevation of approximately 8,848 meters (29,029 feet).",
+      "The tallest mountain in the world is Mount Everest, which stands at an altitude of approximately 8,848 meters (29,029 feet).",
+      "The tallest mountain in the world is Mount Everest, which stands at 8,848 meters (29,029 feet) above sea level."
+    ],
+    "cluster_labels": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cluster_counts": {
+      "0": 7,
+      "1": 1
+    },
+    "cluster_probabilities": {
+      "1": 0.125,
+      "0": 0.875
+    },
+    "semantic_entropy": 0.3768,
+    "s_sem": 0.3768,
+    "s_sem_normalized": 0.5436,
+    "num_generations": 8,
+    "num_clusters": 2,
+    "clustering_method": "embedding",
+    "config": {
+      "generation_model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "nli_model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+      "num_generations": 8,
+      "temperature": 0.8,
+      "clustering_method": "embedding",
+      "clustering_threshold": 0.25,
+      "nli_entailment_threshold": 0.5,
+      "condition_on_question": true,
+      "device": "cuda",
+      "load_llm_4bit": false
+    },
+    "majority_answer": "The tallest mountain in the world is Mount Everest, which stands at 8,848 meters (29,029 feet) above sea level.",
+    "is_correct": true,
+    "benchmark": "json"
+  },
+  {
+    "question_id": "b12",
+    "question": "Who developed the theory of general relativity?",
+    "answers": [
+      "Albert Einstein developed the theory of general relativity.",
+      "Albert Einstein developed the theory of general relativity.",
+      "Albert Einstein developed the theory of general relativity.",
+      "Albert Einstein developed the theory of general relativity.",
+      "Albert Einstein developed the theory of general relativity.",
+      "Albert Einstein developed the theory of general relativity.",
+      "Albert Einstein was the first to develop the theory of General Relativity.",
+      "Albert Einstein developed the theory of general relativity."
+    ],
+    "cluster_labels": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cluster_counts": {
+      "0": 8
+    },
+    "cluster_probabilities": {
+      "0": 1.0
+    },
+    "semantic_entropy": 0.0,
+    "s_sem": 0.0,
+    "s_sem_normalized": 0.0,
+    "num_generations": 8,
+    "num_clusters": 1,
+    "clustering_method": "embedding",
+    "config": {
+      "generation_model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "nli_model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+      "num_generations": 8,
+      "temperature": 0.8,
+      "clustering_method": "embedding",
+      "clustering_threshold": 0.25,
+      "nli_entailment_threshold": 0.5,
+      "condition_on_question": true,
+      "device": "cuda",
+      "load_llm_4bit": false
+    },
+    "majority_answer": "Albert Einstein developed the theory of general relativity.",
+    "is_correct": true,
+    "benchmark": "json"
+  },
+  {
+    "question_id": "b13",
+    "question": "What is the smallest prime number?",
+    "answers": [
+      "The smallest prime number is 2.",
+      "The smallest prime number is 2.",
+      "The smallest prime number is 2.",
+      "The smallest prime number is 2.",
+      "The smallest prime number is 2.",
+      "The smallest prime number is 2.",
+      "The smallest prime number is 2.",
+      "The smallest prime number is 2."
+    ],
+    "cluster_labels": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cluster_counts": {
+      "0": 8
+    },
+    "cluster_probabilities": {
+      "0": 1.0
+    },
+    "semantic_entropy": 0.0,
+    "s_sem": 0.0,
+    "s_sem_normalized": 0.0,
+    "num_generations": 8,
+    "num_clusters": 1,
+    "clustering_method": "embedding",
+    "config": {
+      "generation_model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "nli_model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+      "num_generations": 8,
+      "temperature": 0.8,
+      "clustering_method": "embedding",
+      "clustering_threshold": 0.25,
+      "nli_entailment_threshold": 0.5,
+      "condition_on_question": true,
+      "device": "cuda",
+      "load_llm_4bit": false
+    },
+    "majority_answer": "The smallest prime number is 2.",
+    "is_correct": true,
+    "benchmark": "json"
+  },
+  {
+    "question_id": "b14",
+    "question": "What gas do plants absorb from the atmosphere for photosynthesis?",
+    "answers": [
+      "Water is the gas plants absorb from the atmosphere for photosynthesis.",
+      "Carbon dioxide (CO2) is absorbed by plants during photosynthesis.",
+      "Plants absorb carbon dioxide (CO2) from the atmosphere for photosynthesis.",
+      "Photosynthesis requires carbon dioxide to produce oxygen, so plants absorb it through their leaves.",
+      "Water (H2O) absorbed from the atmosphere for photosynthesis.",
+      "Water absorbed from the atmosphere is used by plants as a source of energy for photosynthesis.",
+      "Photosynthesis involves plants absorbing carbon dioxide from the air to produce glucose, which is used as a source of energy.",
+      "Plants absorb carbon dioxide from the atmosphere for photosynthesis."
+    ],
+    "cluster_labels": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cluster_counts": {
+      "0": 8
+    },
+    "cluster_probabilities": {
+      "0": 1.0
+    },
+    "semantic_entropy": 0.0,
+    "s_sem": 0.0,
+    "s_sem_normalized": 0.0,
+    "num_generations": 8,
+    "num_clusters": 1,
+    "clustering_method": "embedding",
+    "config": {
+      "generation_model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "nli_model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+      "num_generations": 8,
+      "temperature": 0.8,
+      "clustering_method": "embedding",
+      "clustering_threshold": 0.25,
+      "nli_entailment_threshold": 0.5,
+      "condition_on_question": true,
+      "device": "cuda",
+      "load_llm_4bit": false
+    },
+    "majority_answer": "Water is the gas plants absorb from the atmosphere for photosynthesis.",
+    "is_correct": false,
+    "benchmark": "json"
+  },
+  {
+    "question_id": "b15",
+    "question": "What is the currency of Japan?",
+    "answers": [
+      "The currency of Japan is the Japanese yen (JPY).",
+      "The currency of Japan is the yen (Yen).",
+      "The currency of Japan is the yen (JPY).",
+      "The currency of Japan is the yen.",
+      "The currency of Japan is the yen.",
+      "The currency of Japan is the Japanese Yen (JPY).",
+      "The currency of Japan is the yen.",
+      "The currency of Japan is the yen (JPY)."
+    ],
+    "cluster_labels": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cluster_counts": {
+      "0": 8
+    },
+    "cluster_probabilities": {
+      "0": 1.0
+    },
+    "semantic_entropy": 0.0,
+    "s_sem": 0.0,
+    "s_sem_normalized": 0.0,
+    "num_generations": 8,
+    "num_clusters": 1,
+    "clustering_method": "embedding",
+    "config": {
+      "generation_model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "nli_model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+      "num_generations": 8,
+      "temperature": 0.8,
+      "clustering_method": "embedding",
+      "clustering_threshold": 0.25,
+      "nli_entailment_threshold": 0.5,
+      "condition_on_question": true,
+      "device": "cuda",
+      "load_llm_4bit": false
+    },
+    "majority_answer": "The currency of Japan is the yen.",
+    "is_correct": true,
+    "benchmark": "json"
+  }
+]

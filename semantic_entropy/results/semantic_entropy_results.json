@@ -1,0 +1,28 @@
+[
+  {
+    "question_id": "demo",
+    "question": "What is the capital of France?",
+    "answers": [
+      "Paris",
+      "Paris is the capital of France.",
+      "Paris",
+      "Paris, the capital of France, has the largest metropolitan population outside Paris.",
+      "Paris, also known as \"la Ville de Paris\" (the City of Paris), is the capital of France."
+    ],
+    "cluster_labels": [
+      1,
+      0,
+      1,
+      2,
+      0
+    ],
+    "cluster_counts": {
+      "0": 2,
+      "1": 2,
+      "2": 1
+    },
+    "semantic_entropy": 1.0549,
+    "num_generations": 5,
+    "clustering_method": "embedding"
+  }
+]

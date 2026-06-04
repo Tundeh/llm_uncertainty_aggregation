@@ -1,0 +1,17 @@
+[
+  {
+    "question_id": "q1",
+    "question": "What is the capital of France?",
+    "gold_answers": ["Paris", "paris"]
+  },
+  {
+    "question_id": "q2",
+    "question": "Who wrote Romeo and Juliet?",
+    "gold_answers": ["William Shakespeare", "Shakespeare"]
+  },
+  {
+    "question_id": "q3",
+    "question": "What is the chemical formula for water?",
+    "gold_answers": ["H2O", "H₂O"]
+  }
+]

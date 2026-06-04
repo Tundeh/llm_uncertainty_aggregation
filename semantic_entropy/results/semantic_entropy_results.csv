@@ -1,0 +1,2 @@
+question_id,question,semantic_entropy,num_clusters,num_answers,answers,cluster_labels
+demo,What is the capital of France?,1.0549,3,5,"Paris | Paris is the capital of France. | Paris | Paris, the capital of France, has the largest metropolitan population outside Paris. | Paris, also known as ""la Ville de Paris"" (the City of Paris), is the capital of France.","[1, 0, 1, 2, 0]"

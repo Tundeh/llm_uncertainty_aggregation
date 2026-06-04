@@ -1,0 +1,11 @@
+question_id,s_sem,num_generations,num_clusters,clustering_method,is_correct,benchmark
+triviaqa_validation_0,1.9062,8,7,embedding,False,triviaqa
+triviaqa_validation_1,1.9062,8,7,embedding,False,triviaqa
+triviaqa_validation_2,1.3863,8,5,embedding,False,triviaqa
+triviaqa_validation_3,1.4942,8,5,embedding,False,triviaqa
+triviaqa_validation_4,0.3768,8,2,embedding,False,triviaqa
+triviaqa_validation_5,2.0794,8,8,embedding,False,triviaqa
+triviaqa_validation_6,1.3863,8,5,embedding,False,triviaqa
+triviaqa_validation_7,1.0735,8,4,embedding,False,triviaqa
+triviaqa_validation_8,0.9003,8,3,embedding,True,triviaqa
+triviaqa_validation_9,1.0822,8,3,embedding,False,triviaqa
